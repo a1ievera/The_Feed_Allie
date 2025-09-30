@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    height: 100vh;
+    background-color: #ffd6e0;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.3) 2px, transparent 2px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.3) 2px, transparent 2px);
+    background-size: 30px 30px;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.back-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 24px;
+    color: #f680bb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    line-height: 1;
+    z-index: 10;
+}
+
+.back-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.content {
+    padding: 100px 20px 20px;
+    height: 100vh;
+    position: relative;
+}
+
+.photo1 {
+    position: absolute;
+    width: 500px;
+    height: auto;
+    top: 17%;
+    left: 0%;
+    z-index: 1;
+}
+
+.photo2 {
+    position: absolute;
+    width: 550px;
+    height: auto;
+    top: 14%;
+    left: 30%;
+    z-index: 1;
+}
+
+.photo3 {
+    position: absolute;
+    width: 500px;
+    height: auto;
+    top: 18%;
+    left: 65%;
+    z-index: 1;
+}
+
+.tape1 {
+    position: absolute;
+    width: 200px;
+    height: auto;
+    top: 11%;
+    left: 11%;
+    z-index: 1;
+    transform: rotate(-3deg);
+}
+
+.tape2 {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 6%;
+    left: 39%;
+    z-index: 1;
+}
+
+.tape3 {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    top: 7%;
+    left: 72%;
+    z-index: 1;
+    transform: rotate(3deg);
+}
+.text1 {
+    position: absolute;
+    left: 24%;
+    top: 45%;
+    transform: rotate(-90deg);
+    transform-origin: center;
+    font-size: 50px;
+    color: #2f2222;
+    white-space: nowrap;
+    z-index: 3;
+    font-weight: bold;
+    font-family: 'twinkle star', cursive;
+}
+
+.text2 {
+    position: absolute;
+    left: 58%;
+    top: 45%;
+    transform: rotate(-90deg);
+    transform-origin: center;
+    font-size: 50px;
+    color: #2f2222;
+    white-space: nowrap;
+    z-index: 3;
+    font-weight: bold;
+    font-family: 'twinkle star', cursive;
+}
